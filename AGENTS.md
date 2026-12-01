@@ -28,8 +28,8 @@ For a Cursor Cloud Agent, including one started by Grok Bot. Nothing under `$SYN
 - **Scope.** Do what the task asks and nothing else. A small change stays small. A finding outside the task is a note in the PR, not more work in this branch.
 - **Tracking.** Measurement stays on. A new form or CTA gets an event with its placement. Consent is settled policy: do not add, raise, or design around a gate, banner, or opt-in.
 - **Look at it.** Match how this site's own pages present the same thing. A change to a form, CTA, booking, or checkout gets a rendered browser check, and the PR says what was not rendered.
-- **Commit trailer.** End every commit with `Co-Authored-By: SYNTAX AI v6.17.0 (using {your exact model name}) <syntax@qntxlabs.com>`.
-- **PR footer.** End the PR body with `Generated with SYNTAX AI v6.17.0 (using {your exact model name}) - QNTx Labs`.
+- **Commit trailer.** End every commit with `Co-Authored-By: SYNTAX AI v6.20.0 (using {your exact model name}) <syntax@qntxlabs.com>`.
+- **PR footer.** End the PR body with `Generated with SYNTAX AI v6.20.0 (using {your exact model name}) - QNTx Labs`.
 - **Docs.** When behavior changes, update `STATE.md` and `PLAN.md` the way those files already do it.
 - **Review.** Do not start reviewers yourself. A local job reviews each new head of a `cursor/*` branch and posts the `syntax/review` status. If it fails, the findings are in a PR comment: fix what is in scope and push, and it reviews again.
 - **Leave to Jeff.** Merging, deploying, force-pushing, pushing to the default branch, and skipping git hooks.
